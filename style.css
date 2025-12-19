@@ -1,0 +1,64 @@
+
+
+body { font-family: 'Segoe UI', sans-serif; }
+
+.hero-section {
+  min-height: 90vh;
+}
+.hero-section span { color: #1677ff; }
+.hero-section p { max-width: 600px; color: #6c757d; }
+
+.section-title {
+  text-align: center;
+  font-weight: 700;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+   text-align: center; 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.icon { font-size: 40px; }
+
+.pricing-card {
+  background: #fff;
+  border-radius: 4px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  height: 400px;
+  
+}
+
+.pricing-card ul { list-style: none; padding: 0; margin: 25px 0; }
+/* 
+.check { color: #28a745; }
+.cross { color: #dc3545; } */
+
+.featured { padding: 0; overflow: hidden; }
+.featured-header {
+  background: #1677ff;
+  color: #fff;
+  padding: 30px;
+  
+}
+.featured-body { padding: 30px; }
+
+.popular {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ffc107;
+  padding: 4px 10px;
+  font-size: 0.65rem;
+  border-radius: 20px;
+}
+
+.footer { background: #1f2328; color: #fff; }
+.footer ul { list-style: none; padding: 0; }
+
+
+
